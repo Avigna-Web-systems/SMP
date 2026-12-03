@@ -74,7 +74,12 @@ new class extends Component {
         <div class="text-center pt-[20px] text-[25px] text-gray-600 underline">Student Information</div>
 
 
-
+         
+        <div class="ml-[130px]">
+            <img src="{{ asset('images/student1.jpeg') }}" alt="" class="w-[150px] h-[150px] bg-white">
+            <br>
+            <input type="file" name="" id="" class="bg-white text-center w-auto py-[px] rounded-[8px]">
+        </div>
         {{-- </div> --}}
 
 

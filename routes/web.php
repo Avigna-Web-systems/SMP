@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\Route;
 
 
 Route::livewire('/','student.list')->name('student.list');
-// Route::livewire('/','student.inputpage');
+ Route::livewire('/inputpage','student.inputpage');
 
 
 Route::livewire('/student/edit/{id}', 'student.editpage')->name('student.edit');
